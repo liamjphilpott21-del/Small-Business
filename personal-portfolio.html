@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Avery Morgan Studio | Custom WebDesign Services</title>
+  <style>
+    :root{--accent:#2f6f8f;--muted:#eef7fb;--dark:#1f2c33;--text:#52707f;--border:#dcecf3}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6;margin:0;color:var(--dark);background:#fcfeff}
+    header{background:linear-gradient(90deg,#eaf6fc 0%,#fcfeff 100%);padding:24px 16px;border-bottom:1px solid var(--border)}
+    .container{max-width:1080px;margin:0 auto;padding:24px}
+    nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+    .logo{font-weight:800;color:var(--accent);text-decoration:none}
+    .btn{display:inline-block;padding:10px 14px;background:var(--accent);color:white;border-radius:999px;text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:24px 0 12px}
+    .hero h1{font-size:clamp(2rem,3vw,2.8rem);margin:0 0 10px}
+    .hero p{color:var(--text)}
+    .card{background:var(--muted);padding:18px;border-radius:16px;margin-top:16px;border:1px solid var(--border)}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:12px}
+    .project{background:white;padding:12px 14px;border-radius:12px;border:1px solid var(--border)}
+    .project strong{display:block;margin-bottom:4px}
+    .pill{display:inline-block;padding:4px 8px;background:#dcecf3;border-radius:999px;font-size:.8rem;color:var(--accent);margin-bottom:8px}
+    footer{padding:24px 0;color:#5e7786;border-top:1px solid var(--border);margin-top:24px}
+    @media(max-width:720px){.hero,.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="Index.html">Avery Morgan Studio</a>
+        <a class="btn" href="Index.html">Back to portfolio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="pill">Brand Strategy • Web Design • Creative Direction</p>
+        <h1>I design calm, modern experiences for ambitious founders.</h1>
+        <p>I help service businesses and personal brands present themselves with clarity, confidence, and visual polish.</p>
+        <p><a class="btn" href="#projects">See recent work</a></p>
+      </div>
+      <div class="card">
+        <h3>Available for</h3>
+        <ul>
+          <li>Website design and refreshes</li>
+          <li>Brand identity support</li>
+          <li>Landing pages and launch assets</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="card">
+      <h3>Selected projects</h3>
+      <div class="project-grid">
+        <div class="project"><strong>Northwood Studio</strong>Luxury wellness website with strong service storytelling.</div>
+        <div class="project"><strong>Harbor & Co.</strong>Editorial-inspired portfolio and launch page.</div>
+        <div class="project"><strong>Atlas Advisory</strong>Clean consulting site with thought leadership sections.</div>
+      </div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Services</h3>
+        <ul>
+          <li>One-page website design</li>
+          <li>Full multi-page websites</li>
+          <li>Brand messaging and content structure</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>What clients say</h3>
+        <p>“Avery made our site feel refined and immediately more credible.”</p>
+        <p>“Everything felt thoughtful, clear, and beautifully executed.”</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Avery Morgan Studio — thoughtful design for modern brands and personal stories.</p>
+    </div>
+  </footer>
+</body>
+</html>

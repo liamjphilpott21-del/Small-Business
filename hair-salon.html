@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Luna Salon Studio | Custom WebDesign Services</title>
+  <style>
+    :root{--accent:#7a4b8f;--muted:#f7f0fb;--dark:#2a1f2f;--text:#6d5973;--border:#e8ddef}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6;margin:0;color:var(--dark);background:#fefcff}
+    header{background:linear-gradient(90deg,#f7ecff 0%,#fefcff 100%);padding:24px 16px;border-bottom:1px solid var(--border)}
+    .container{max-width:1080px;margin:0 auto;padding:24px}
+    nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+    .logo{font-weight:800;color:var(--accent);text-decoration:none}
+    .btn{display:inline-block;padding:10px 14px;background:var(--accent);color:white;border-radius:999px;text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:24px 0 12px}
+    .hero h1{font-size:clamp(2rem,3vw,2.8rem);margin:0 0 10px}
+    .hero p{color:var(--text)}
+    .card{background:var(--muted);padding:18px;border-radius:16px;margin-top:16px;border:1px solid var(--border)}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .service-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:12px}
+    .service{background:white;padding:12px 14px;border-radius:12px;border:1px solid var(--border)}
+    .service strong{display:block;margin-bottom:4px}
+    .pill{display:inline-block;padding:4px 8px;background:#eadff4;border-radius:999px;font-size:.8rem;color:var(--accent);margin-bottom:8px}
+    footer{padding:24px 0;color:#78627a;border-top:1px solid var(--border);margin-top:24px}
+    @media(max-width:720px){.hero,.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="Index.html">Luna Salon Studio</a>
+        <a class="btn" href="Index.html">Back to portfolio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="pill">Cuts • Color • Styling</p>
+        <h1>Refined hair services with a calm, elevated experience.</h1>
+        <p>From precision cuts to glossy color and finishing blowouts, Luna Salon Studio delivers polished results in a boutique setting.</p>
+        <p><a class="btn" href="#services">Explore services</a></p>
+      </div>
+      <div class="card">
+        <h3>Book your visit</h3>
+        <p><strong>Mon – Sat</strong><br/>9:00 AM – 7:00 PM</p>
+        <p><strong>Walk-ins</strong><br/>Available for blowouts</p>
+        <p><strong>Contact</strong><br/>334-892-3590</p>
+      </div>
+    </section>
+
+    <section id="services" class="card">
+      <h3>Popular services</h3>
+      <div class="service-list">
+        <div class="service"><strong>Signature Cut</strong>$85 • Precision shaping and styling</div>
+        <div class="service"><strong>Gloss Treatment</strong>$95 • Soft shine and healthy finish</div>
+        <div class="service"><strong>Blowout</strong>$55 • Smooth, polished style</div>
+        <div class="service"><strong>Color Refresh</strong>$120 • Toner and root blend</div>
+      </div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Meet the team</h3>
+        <ul>
+          <li>Ava — Specialist in soft layers and precision bobs</li>
+          <li>Mina — Colorist focused on dimensional glossing</li>
+          <li>Jules — Bridal styling and event finishing</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Client favorites</h3>
+        <p>“The most relaxing salon appointment I’ve had in years.”</p>
+        <p>“My hair looked incredible and the service felt effortless.”</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Luna Salon Studio — polished styling, attentive service, and a space made to feel calm.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Velvet Roast | Custom WebDesign Services</title>
+  <style>
+    :root{--accent:#8b5e3c;--muted:#f8efe8;--dark:#2f241d;--text:#6c584c;--border:#e9dccf}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6;margin:0;color:var(--dark);background:#fffdfb}
+    header{background:linear-gradient(90deg,#f9ebde 0%,#fffdfb 100%);padding:24px 16px;border-bottom:1px solid var(--border)}
+    .container{max-width:1080px;margin:0 auto;padding:24px}
+    nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+    .logo{font-weight:800;color:var(--accent);text-decoration:none}
+    .btn{display:inline-block;padding:10px 14px;background:var(--accent);color:white;border-radius:999px;text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:24px 0 12px}
+    .hero h1{font-size:clamp(2rem,3vw,2.8rem);margin:0 0 10px}
+    .hero p{color:var(--text)}
+    .card{background:var(--muted);padding:18px;border-radius:16px;margin-top:16px;border:1px solid var(--border)}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px}
+    .item{background:white;padding:14px;border-radius:12px;border:1px solid var(--border)}
+    .item strong{display:block;margin-bottom:4px}
+    .tag{display:inline-block;padding:4px 8px;background:#f4e5d2;border-radius:999px;font-size:.8rem;color:var(--accent);margin-bottom:8px}
+    footer{padding:24px 0;color:#7a6a5c;border-top:1px solid var(--border);margin-top:24px}
+    @media(max-width:720px){.hero,.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="Index.html">The Velvet Roast</a>
+        <a class="btn" href="Index.html">Back to portfolio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="tag">Coffee • Pastries • Breakfast</p>
+        <h1>Freshly roasted coffee and slow mornings.</h1>
+        <p>From opening espresso to evening pastries, The Velvet Roast is built for relaxed conversations, quick meetings, and a warm welcome at every visit.</p>
+        <p><a class="btn" href="#menu">View full menu</a></p>
+      </div>
+      <div class="card">
+        <h3>Visit us</h3>
+        <p><strong>Open daily</strong><br/>7:00 AM – 4:00 PM</p>
+        <p><strong>Location</strong><br/>18 Market Street, Downtown</p>
+        <p><strong>Call ahead</strong><br/>334-892-3590</p>
+      </div>
+    </section>
+
+    <section id="menu" class="card">
+      <h3>Signature menu</h3>
+      <div class="menu-grid">
+        <div class="item">
+          <strong>Velvet Latte</strong>
+          <span>House espresso, vanilla bean, silky foam.</span>
+          <p><strong>$4.50</strong></p>
+        </div>
+        <div class="item">
+          <strong>Honey Almond Flat White</strong>
+          <span>Bold espresso with honey almond milk and warm spices.</span>
+          <p><strong>$4.80</strong></p>
+        </div>
+        <div class="item">
+          <strong>Piccolo Cortado</strong>
+          <span>Single espresso softened with steamed milk.</span>
+          <p><strong>$3.30</strong></p>
+        </div>
+        <div class="item">
+          <strong>Seasonal Filter Coffee</strong>
+          <span>Daily single-origin brew served black or with milk.</span>
+          <p><strong>$3.20</strong></p>
+        </div>
+      </div>
+      <h3 style="margin-top:20px">Bakery & breakfast</h3>
+      <div class="menu-grid">
+        <div class="item">
+          <strong>Maple Cinnamon Roll</strong>
+          <span>Warm pastry glazed with maple cream and toasted pecans.</span>
+          <p><strong>$3.90</strong></p>
+        </div>
+        <div class="item">
+          <strong>Avocado Toast</strong>
+          <span>Rustic sourdough, smashed avocado, lemon and chilli flakes.</span>
+          <p><strong>$6.50</strong></p>
+        </div>
+        <div class="item">
+          <strong>Berry & Yogurt Parfait</strong>
+          <span>Greek yogurt, granola, honey and fresh berries.</span>
+          <p><strong>$5.20</strong></p>
+        </div>
+        <div class="item">
+          <strong>Smoked Salmon Bagel</strong>
+          <span>Toasted bagel, cream cheese, dill, capers and lemon.</span>
+          <p><strong>$7.20</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Morning favorites</h3>
+        <ul>
+          <li>Seasonal drip coffee</li>
+          <li>Breakfast sandwiches</li>
+          <li>Freshly baked croissants</li>
+          <li>Plant-based milk options</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>What guests love</h3>
+        <p>“The best place for a calm start to the day.”</p>
+        <p>“Warm service, excellent coffee, and perfect pastries.”</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>The Velvet Roast — crafted for cozy mornings, polished service, and memorable local hospitality.</p>
+    </div>
+  </footer>
+</body>
+</html>
